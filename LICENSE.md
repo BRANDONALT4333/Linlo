@@ -1,31 +1,42 @@
-EWSW 2.0
+**EWSW 2.0**
+
 ECLIPSES WONDER OF SOFTWARE AND WORK
 
 Made by the MonroeKernelWorks Team
-October 15, 2026
+Last Updated: October 15, 2026
 
 Discord: eclipsegmdwastaken
 Email: brandonlavine59@gmail.com
 
 ============================================================
 
-ECLIPSES WONDER OF SOFTWARE AND WORK LICENSE 2.0
+**ECLIPSES WONDER OF SOFTWARE AND WORK LICENSE 2.0**
+
 Copyright © 2026, EclipseGMD (MonroeKernelWorks)
+
 This work is released under the Eclipses Wonder of Software and Work License 2.0 ("EWSW-2.0").
-PREAMBLE
+
+**PREAMBLE**
+
 The Eclipses Wonder of Software and Work ("EWSW") is founded upon the following principles:
-People Over Profits
-Love and Dedication Over Profit-Driven Work
-Rejection of Reward
-Doing It for Free and Voluntary
-Freedom Over Restriction
-Preservation Over Abandonment
-Access Without Obligation
+
+-People Over Profits
+-Love and Dedication Over Profit-Driven Work
+-Rejection of Reward
+-Doing It for Free and Voluntary
+-Freedom Over Restriction
+-Preservation Over Abandonment
+-Access Without Obligation
+
 EWSW-2.0 exists to grant recipients the greatest practical freedom legally possible over the work to which it applies.
 The creator intends to relinquish as many rights as legally possible, dedicate the work to the public domain to the fullest extent permitted by law, and provide an irrevocable fallback license for any rights that cannot be relinquished.
+
 EWSW-2.0 does not require recipients to adopt the creator's philosophy, contribute anything in return, release modifications, recognize the creator, or distribute their own work under this license.
+
 The creator gives the work because they choose to give it.
+
 The recipient owes nothing in return.
+
 1. DEFINITIONS
 For the purposes of EWSW-2.0:
 1.1. "Work" means the software, source code, object code, documentation, artwork, designs, written material, hardware designs, creative material, or other subject matter that the creator expressly releases under EWSW-2.0.
@@ -232,6 +243,7 @@ Any invalid or unenforceable provision shall be limited or interpreted only to t
 No obligation to pay, attribute, contribute, publish modifications, maintain the Work, or provide support shall be implied merely from receiving or using the Work.
 20. FINAL STATEMENT
 The Creator releases this Work under EWSW-2.0 because they choose to give it to others.
+
 Use it.
 Copy it.
 Study it.
@@ -255,6 +267,7 @@ You do not owe the Creator a continuation of their project.
 You do not owe the Creator anything merely because they gave you the Work.
 The Creator gave it because they wanted to.
 That is the point.
+
 ============================================================
 LOVE OVER PROFIT FIRST.
 FREEDOM WITHOUT OBLIGATION.
