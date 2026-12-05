@@ -6,7 +6,8 @@ GitHub: https://github.com/BRANDONALT4333/
 
 A **huge** thank-you to everyone who helped make Linlo possible! Whether you tested the application, supported the project, or simply hung around and was just a friend, I appreciate you all, seriously.
 
-DEVELOPERS AND TESTERS
+**DEVELOPERS AND TESTERS**
+
 EclipseGMD (myself duh) — Developer, LMDE/Debian tester, Fedora tester, FreeBSD tester, openSUSE tester
 
 Avelyn — macOS tester, Fedora tester
