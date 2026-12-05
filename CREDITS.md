@@ -6,7 +6,7 @@ GitHub: https://github.com/BRANDONALT4333/
 
 1. SOFTWARE LICENSE
 By publishing this work under EWSW 2.0, the authors dedicate this 
-software and associated documentation files to the public domain. 
+software and associated documentation files to the public domain. Prop assets used in the logo are not public domain. 
 
 You are granted an unconditioned, perpetual, royalty-free license 
 to use, study, copy, modify, merge, publish, and distribute this 
