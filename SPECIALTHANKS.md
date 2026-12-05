@@ -25,11 +25,12 @@ Cuffy, Butterboy, Azul, Jaxon, Landon/RDRJMM (My brother!), MittensEAS, Jesper, 
 
 Thank you all for your support!
 
-RANDOM SHOUTOUTS
+**RANDOM SHOUTOUTS**
+
 Seiba — Because hes a good friend that I wish I got to talk with more on Discord
 
 Avelyn — She was my childhood friend from the start, we been through everything, much love girl!
 
 Cruz and his Discord community — Much love! Thank you Cruz, for letting me on your live stream and gain tons of new friends and a community I love to interact with!
 
-Linus Torvalds — For Linux, of course! We love you Linus!
+Linus Torvalds — For Linux, of course! We love you Linus! Without the freedom of Linux, I would have never been able to make this project.
