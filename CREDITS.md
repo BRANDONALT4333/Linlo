@@ -1,7 +1,8 @@
-Linlo License & Asset Attribution (EWSW 2.0 Framework)
-----------------------------------------------------------------------
+Linlo License & Asset Attribution (EWSW 2.0 Framework) (Part 1: Credits)
+------------------------------------------------------------------------
 Copyright © 2026 MonroeKernelWorks and EclipseGMD
-GitHub: https://github.com
+
+GitHub: https://github.com/BRANDONALT4333/
 
 1. SOFTWARE LICENSE
 By publishing this work under EWSW 2.0, the authors dedicate this 
