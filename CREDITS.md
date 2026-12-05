@@ -1,4 +1,4 @@
-Linlo License & Asset Attribution (EWSW 2.0 Framework) (Part 1: Credits)
+Linlo License & Asset Attribution (EWSW 2.0 Framework) (Part 1: Asset Attribution Credits)
 ------------------------------------------------------------------------
 Copyright © 2026 MonroeKernelWorks and EclipseGMD
 
