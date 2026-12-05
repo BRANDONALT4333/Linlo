@@ -1,11 +1,15 @@
 # Eclipses Wonder of Software and Work License 2.0 (EWSW 2.0)
 
 **Made by:** The MonroeKernelWorks Team
+
 **Last Updated:** October 15, 2026
+
 **Discord:** `eclipsegmdwastaken`
+
 **Email:** brandonlavine59@gmail.com
 
 > **Copyright © 2026 EclipseGMD / MonroeKernelWorks**
+
 > This work is released under the Eclipses Wonder of Software and Work License 2.0 (EWSW 2.0).
 
 ---
