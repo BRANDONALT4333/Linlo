@@ -78,7 +78,7 @@ linlo
 
 You do not need to use ./linlo or navigate to your Downloads directory.
 
-9. Verify the installation
+# 9. Verify the installation
 Run:
 
 command -v linlo
