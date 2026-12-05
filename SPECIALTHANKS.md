@@ -20,7 +20,8 @@ Adam — LMDE/Debian tester, Fedora tester
 
 Anthoney — macOS tester, discovered v1.1 bug
 
-SPECIAL THANKS
+**SPECIAL THANKS**
+
 Cuffy, Butterboy, Azul, Jaxon, Landon/RDRJMM (My brother!), MittensEAS, Jesper, Monnie, Seiba, Echo, and Flame.
 
 Thank you all for your support!
