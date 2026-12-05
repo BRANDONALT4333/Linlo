@@ -17,6 +17,9 @@ The Linlo logo and associated branding materials incorporate the
 "Magnifying Glass (Kisekae Prop)" asset designed by AnimeAndLEGOFan2000.
 Source: https://deviantart.com, https://www.deviantart.com/animeandlegofan2000/art/Magnifying-Glass-(Kisekae-Prop)-992879005
 
+ANIMEANDLEGOFAN2000 LICENSE TERMS AND CREDIT:
+"By the way, this is a downloadable prop for Kisekae/KKL. So, feel free to download it and use it for one of your stories but make sure you credit me"
+
 The original magnifying glass asset remains the intellectual property 
 of AnimeAndLEGOFan2000 and is utilized here under the creator's 
 attribution guidelines.
