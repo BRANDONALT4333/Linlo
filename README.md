@@ -9,7 +9,7 @@ How to build locally:
 
 Linlo is distributed as a standalone executable file named linlo. This guide explains how to manually install, update, and uninstall Linlo on Linux, FreeBSD, and macOS.
 
-FreeBSD users: Please ensure you have installed the dependencies listed on the Dependencies page below before running Linlo. FreeBSD users must install findutils using the command provided on that page.
+FreeBSD users: Please ensure you have installed the dependencies listed on the Dependencies page below before running Linlo. Users of FreeBSD **must ensure findutils is installed**. If not, use the command provided on the bottom of the page.
 
 macOS users: Please ensure you use the beta version of Linlo. **It is not listed on the GitHub.** Download on my site: https://sites.google.com/view/linlofilefinder/downloads
 
